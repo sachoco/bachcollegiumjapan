@@ -7,11 +7,11 @@
                      <!-- Slide item 1 -->
                         <div class="slide-item subscription">
                             <?php if(ICL_LANGUAGE_CODE=="en"): ?>
-                                <a href="https://bachcollegiumjapan.org/en/26-27-subscription-en/">
+                                <a href="https://bachcollegiumjapan.org/en/27-28-subscription-en/">
                             <?php else: ?>
-                                <a href="https://bachcollegiumjapan.org/26-27-subscription/">
+                                <a href="https://bachcollegiumjapan.org/27-28-subscription/">
                             <?php endif; ?>
-                            <div class="slide-bg" style="width: 100%; height: 100%; opacity: 1; visibility: inherit; background-image: url(<?php echo bloginfo('template_directory' ); ?>/library/images/slideshow/subscription2026.jpg); background-color: rgba(0, 0, 0, 0); background-size: cover; background-position: 100%; background-repeat: no-repeat;"></div>
+                            <div class="slide-bg" style="width: 100%; height: 100%; opacity: 1; visibility: inherit; background-image: url(<?php echo bloginfo('template_directory' ); ?>/library/images/slideshow/subscription2027.jpg); background-color: rgba(0, 0, 0, 0); background-size: cover; background-position: 100%; background-repeat: no-repeat;"></div>
 <!--                             <div class="slide-content left" style="padding:20px 70px;width:500px"> -->
                             <div class="slide-content left" >
                                 <div class="inner-content">
@@ -19,7 +19,7 @@
                                     <div><?php _e("Bach Collegium Japan","bonestheme"); ?></div>
                                     <img class="divider" style="display: block;margin:auto;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAADEUlfTAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAERJREFUeNpiYEAD////V2DABoAS64H4PzaJgP8IUAASY4RKvAdSAmjqLzBBGROB+AOa5AdkYx2QjE3AZu9+qBVgABBgAL2WNvKVGTq0AAAAAElFTkSuQmCC" />
 
-                                    <h1 ><?php _e("Season 2026-2027<br>Subscription Concerts","bonestheme"); ?></h1>
+                                    <h1 ><?php _e("Season 2027-2028<br>Subscription Concerts","bonestheme"); ?></h1>
 <!--
                                     <h1 >
 	                                    <div >Season 2024-2025</div>
@@ -41,7 +41,7 @@
 <!--                                     <h1 ><?php _e("2023-2024シーズン 定期演奏会<br>公演ラインナップ決定","bonestheme"); ?></h1> -->
 <!--                                     <h1><?php _e("2025-2026シーズン<br>定期演奏会<br><span class='small'>ベートーヴェンへの道</span><br>＆<br>コラールカンタータ300年プロジェクト","bonestheme"); ?></h1> -->
                                     <h1 >
-	                                    <div >2026-2027シーズン</div>
+	                                    <div >2027-2028シーズン</div>
 	                                    <div >定期演奏会</div>
                                     </h1>
 
