@@ -71,7 +71,7 @@
 							<section>
 								<div class="image"><?php the_post_thumbnail(); ?></div>
 								<div class="title"><?php the_title(); ?></div>
-<!-- 								<div class="category"><?php the_terms($artist->ID,'artist_category'); ?></div>
+<!-- 								<div class="category"><?php // the_terms($artist->ID,'artist_category'); ?></div>
  -->							</section>
 						</article>
 					<?php

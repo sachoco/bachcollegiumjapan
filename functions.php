@@ -393,7 +393,7 @@ add_action( 'wp_ajax_get_content', 'get_content_callback');
 add_action( 'wp_ajax_nopriv_get_content', 'get_content_callback');
 function get_content_callback(){
   global $post;
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
   $post = get_post($id);
   setup_postdata( $post ); 
 
