@@ -611,8 +611,8 @@ add_action( 'wp_ajax_get_concerts', 'get_concerts_callback');
 add_action( 'wp_ajax_nopriv_get_concerts', 'get_concerts_callback');
 function get_concerts_callback(){
   global $post;
-  if(isset($_REQUEST[taxonomy])) $tax = $_REQUEST[taxonomy];
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['taxonomy'])) $tax = $_REQUEST['taxonomy'];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
   $id = explode(",", $id);
   $args = array(
     'post_type' => 'schedule',
@@ -823,8 +823,8 @@ add_action( 'wp_ajax_get_discography', 'get_discography_callback');
 add_action( 'wp_ajax_nopriv_get_discography', 'get_discography_callback');
 function get_discography_callback(){
   global $post;
-  if(isset($_REQUEST[taxonomy])) $tax = $_REQUEST[taxonomy];
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['taxonomy'])) $tax = $_REQUEST['taxonomy'];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
   $id = explode(",", $id);
   $args = array(
     'post_type' => 'discography',
@@ -861,8 +861,8 @@ add_action( 'wp_ajax_get_category', 'get_category_callback');
 add_action( 'wp_ajax_nopriv_get_category', 'get_category_callback');
 function get_category_callback(){
 
-  if(isset($_REQUEST[taxonomy])) $tax = $_REQUEST[taxonomy];
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['taxonomy'])) $tax = $_REQUEST['taxonomy'];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
 
   $args = array(
       'orderby'           => 'name', 
@@ -895,7 +895,7 @@ add_action( 'wp_ajax_get_content_video', 'get_content_video_callback');
 add_action( 'wp_ajax_nopriv_get_content_video', 'get_content_video_callback');
 function get_content_video_callback(){
   global $post;
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
   $post = get_post($id);
   setup_postdata( $post ); 
 
@@ -933,7 +933,7 @@ add_action( 'wp_ajax_get_content_image', 'get_content_image_callback');
 add_action( 'wp_ajax_nopriv_get_content_image', 'get_content_image_callback');
 function get_content_image_callback(){
   global $post;
-  if(isset($_REQUEST[id])) $id = $_REQUEST[id];
+  if(isset($_REQUEST['id'])) $id = $_REQUEST['id'];
   $post = get_post($id);
   setup_postdata( $post ); 
 
